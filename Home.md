@@ -12,3 +12,6 @@
 
 ## API 문서
 [API 문서 바로가기](http://146.56.107.22/swagger-ui/index.html)
+
+## 프로젝트 일정관리
+[프로젝트 일정관리](https://useful-lock-e73.notion.site/03635ad061184bf8a4e712df8c499dd9?v=086863e3c0224d759dfa4e9818ee626e)
