@@ -17,4 +17,4 @@
 [프로젝트 일정관리](https://useful-lock-e73.notion.site/03635ad061184bf8a4e712df8c499dd9?v=086863e3c0224d759dfa4e9818ee626e)
 
 ## Git-Flow 전략
-[Git-Flow 전략 바로가기[(https://github.com/shoestrade/shoestrade/wiki/Git-Flow-%EC%A0%84%EB%9E%B5)
+[Git-Flow 전략 바로가기](https://github.com/shoestrade/shoestrade/wiki/Git-Flow-%EC%A0%84%EB%9E%B5)
